@@ -1,0 +1,775 @@
+{
+  "Q01": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "Subsection (1) does not apply to claims where the cash price of the item is not exceeding \u00a3100 or more than \u00a330,000.",
+      "The creditor is entitled to be indemnified by the supplier for loss suffered in satisfying liability under subsection (1)."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits important conditions regarding the price range for claims and the creditor's right to indemnification."
+  },
+  "Q02": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which specifies the price limits for a section 75 claim."
+  },
+  "Q03": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which specifies the \u00a330 lower and \u00a310,000 upper limits for section 75 of the Consumer Credit Act 1974."
+  },
+  "Q04": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which shows the change in price limits from \u00a330/\u00a310,000 to \u00a3100/\u00a330,000."
+  },
+  "Q05": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "Whether a term is fair is to be determined by taking into account the nature of the subject matter of the contract and by reference to all the circumstances existing when the term was agreed and to all of the other terms of the contract or of any other contract on which it depends (s.62(5))."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits the criteria for determining fairness, which is an important aspect of the section."
+  },
+  "Q06": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "A term is unfair if, contrary to the requirement of good faith, it causes a significant imbalance in the parties' rights and obligations under the contract to the detriment of the consumer (s.62(4)).",
+      "Whether a term is fair is to be determined by taking into account the nature of the subject matter of the contract and by reference to all the circumstances existing when the term was agreed and to all of the other terms of the contract or of any other contract on which it depends (s.62(5))."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits details on how a term is determined to be unfair, which could be relevant to the user's understanding."
+  },
+  "Q07": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "Disclosure of every material circumstance which the insured knows or ought to know, or failing that, disclosure which gives the insurer sufficient information to put a prudent insurer on notice that it needs to make further enquiries for the purpose of revealing those material circumstances.",
+      "In the absence of enquiry, the insured does not need to disclose a circumstance if it diminishes the risk, the insurer knows it, the insurer ought to know it, the insurer is presumed to know it, or it is something as to which the insurer waives information."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer captures the main points but omits specific details about the disclosure requirements and exceptions."
+  },
+  "Q08": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "A failure by the consumer to comply with the insurer's request to confirm or amend particulars previously given is capable of being a misrepresentation for the purposes of this Act."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is supported by the source text, but it misses an important point about the consumer's duty regarding confirming or amending particulars."
+  },
+  "Q09": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "If the insurer treats the contract as terminated, it may refuse all liability for events after the fraudulent act.",
+      "The insurer need not return any premiums paid under the contract if it treats the contract as terminated."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits some details about the insurer's rights after terminating the contract."
+  },
+  "Q10": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "If the insurer shows that there were reasonable grounds for disputing the claim, the insurer does not breach the term merely by failing to pay while the dispute is continuing.",
+      "The conduct of the insurer in handling the claim may be a relevant factor in deciding whether the term was breached."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it misses some important points about disputes and insurer conduct."
+  },
+  "Q11": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "A notice under subsection (1) may embody the exercise by the debtor of any option to purchase goods conferred on him by the agreement, and deal with any other matter arising on, or in relation to, the termination of the agreement.",
+      "A notice under subsection (1), other than a notice relating to a regulated consumer credit agreement secured on land, need not be in writing."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits details about the notice potentially including options to purchase goods and that the notice need not be in writing."
+  },
+  "Q12": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The court shall have regard to all matters it thinks relevant, including matters relating to the creditor and debtor.",
+      "A determination may be made even if the relationship has ended.",
+      "The court shall treat actions by associates of the creditor as if done by the creditor, except where inappropriate.",
+      "Orders cannot be made for exempt agreements under certain conditions, such as regulated mortgage contracts and Bounce Back Loan Scheme agreements."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is supported by the source text, but it omits several important points that are directly relevant to the question."
+  },
+  "Q13": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The right to repair or replacement under section 23 is also available if goods do not conform to the contract.",
+      "The consumer has a short-term right to reject under section 20.",
+      "The consumer can claim damages, seek specific performance, or rely on the breach against a claim by the trader for the price."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer covers key rights but omits some additional remedies available to the consumer under the cited sections."
+  },
+  "Q14": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The quality of goods includes their state and condition; and the following aspects (among others) are in appropriate cases aspects of the quality of goods: fitness for all the purposes for which goods of that kind are usually supplied, appearance and finish, freedom from minor defects, safety, durability.",
+      "The term about satisfactory quality does not cover anything which makes the quality of the goods unsatisfactory if it is specifically drawn to the consumer's attention before the contract is made, where the consumer examines the goods before the contract is made and that examination ought to reveal it, or in the case of a contract to supply goods by sample, which would have been apparent on a reasonable examination of the sample.",
+      "The relevant circumstances include any public statement about the specific characteristics of the goods made by the trader, the producer or any representative of the trader or the producer."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is supported by the source text but omits several important details about what constitutes satisfactory quality."
+  },
+  "Q19": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The source text explains that deduction of tax at source is commonly applied to savings and investment income, and that obligations are now brought together in Part 15 of the Income Tax Act 2007.",
+      "The source text mentions that income tax is deducted from interest at the basic rate in force for the tax year in which the payment is made.",
+      "The source text provides details on 'yearly interest' and 'annual payments' and the requirement for persons other than deposit takers and building societies to deduct tax under specific rules."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits some relevant details about the broader context of tax deduction at source from interest payments."
+  },
+  "Q22": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The legislation removes the need to seek authority from taxpayers before set-off takes place.",
+      "HMRC must inform the taxpayer of the set-off in writing.",
+      "Tax Credit payments, Child Benefit payments, and Guardians Allowance require special treatment as a matter of policy."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it misses some details about the process and exceptions for certain payments."
+  },
+  "Q24": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text."
+  },
+  "Q26": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text. The law governing the agreement is the State of Arizona law without regard to conflicts-of-law rules, and the exclusive venue for disputes is in the federal or state courts located in Maricopa County, Arizona."
+  },
+  "Q29": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "All claims in the expected answer are supported by the cited source text, and there are no missing points."
+  },
+  "Q30": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which states that either party may terminate the agreement without cause with thirty days' written notice."
+  },
+  "Q31": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which states that assignment requires prior written consent from the other party."
+  },
+  "Q32": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which confirms the exclusivity of the manufacturing license within the Territory."
+  },
+  "Q33": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "HMRC's set-off power does not affect its duty to set-off in specific circumstances such as S81 (3) VATA 1994 and some NICs.",
+      "The legislation removes the need to seek authority from taxpayers before set-off takes place.",
+      "HMRC must inform the taxpayer of the set-off in writing."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer correctly identifies the key points about s.75 of the Consumer Credit Act 1974 and HMRC's set-off power under S130 FA2008. However, it omits some details about HMRC's set-off power that are present in the source text."
+  },
+  "Q34": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The source text specifies that the obligation to deduct tax from interest payments by deposit takers was repealed from 6 April 2016, which directly answers the question.",
+      "The source text mentions that banks and building societies previously deducted tax under the 'tax deduction scheme for interest' (TDSI)."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer correctly identifies the repeal of the obligation to deduct tax from interest by deposit takers from 6 April 2016, but it could be clearer by explicitly stating that this repeal directly answers the user's question."
+  },
+  "Q35": {
+    "unsupported_claims": [
+      "The implied term about payment of claims (s.13A) is not in the enacted version; it appears in the current version (Part 4A, added 2017)."
+    ],
+    "missing_points": [
+      "Section 13A details what constitutes a reasonable time for payment of claims, including factors like the type of insurance, size and complexity of the claim, compliance with statutory rules, and factors outside the insurer's control.",
+      "If there are reasonable grounds for disputing the claim, the insurer does not breach the implied term by failing to pay while the dispute is ongoing."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "NEEDS_FIX",
+    "explanation": "The source text does not confirm when s.13A was added, so the claim about its absence in the original enactment is unsupported. Additionally, important details about the implied term are missing."
+  },
+  "Q36": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The distinction between short and yearly interest is much less important now and is relevant only to the obligation to deduct tax.",
+      "The determination of whether interest is short or yearly rests on case law, with no statutory definition.",
+      "The intention of the parties involved in the loan is a key factor in determining whether interest is yearly, as seen in the case Cairns v MacDiarmid."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it misses some important context about the relevance of the distinction and the role of case law in determining the nature of interest."
+  },
+  "Q44": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The only remedies available for a qualifying misrepresentation are set out in Schedule 1."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits the point about the remedies being limited to those in Schedule 1."
+  },
+  "Q45": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The insurer must show that without the misrepresentation, they would not have entered into the contract or would have done so only on different terms.",
+      "The remedies available for a qualifying misrepresentation are set out in Schedule 1."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "NEEDS_FIX",
+    "explanation": "The expected answer is missing key conditions under which an insurer can act on a misrepresentation, specifically the impact of the misrepresentation on the insurer's decision and the reference to available remedies."
+  },
+  "Q46": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "It is presumed, unless the contrary is shown, that the consumer had the knowledge of a reasonable consumer.",
+      "It is presumed, unless the contrary is shown, that the consumer knew that a matter about which the insurer asked a clear and specific question was relevant to the insurer."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits the presumptions about the consumer's knowledge and understanding, which are relevant to the classification of misrepresentations."
+  },
+  "Q47": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which clearly states that a consumer's representation cannot be converted into a warranty by any provision of the contract."
+  },
+  "Q48": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "Subsection (2) does not affect the liability of the insurer in respect of losses occurring, or attributable to something happening before the breach of warranty, or if the breach can be remedied, after it has been remedied.",
+      "A breach of warranty is considered remedied if the risk becomes essentially the same as originally contemplated or if the insured ceases to be in breach.",
+      "Subsection (2) does not apply if the warranty ceases to be applicable due to a change of circumstances, compliance becomes unlawful, or the insurer waives the breach."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "NEEDS_FIX",
+    "explanation": "The expected answer is missing important details about when the insurer's liability is not affected by a breach of warranty and the conditions under which a breach is considered remedied."
+  },
+  "Q49": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which confirms the standard of care as 'reasonable care and skill' and references consumer remedies in section 54."
+  },
+  "Q50": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The quality of digital content includes its state and condition; and aspects such as fitness for purpose, freedom from minor defects, safety, and durability are considered.",
+      "The term about satisfactory quality does not cover issues specifically drawn to the consumer's attention before the contract, or issues that should have been revealed by examination of the digital content or a trial version."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer correctly states that the satisfactory-quality rule applies to digital content and uses a reasonable-person standard. However, it omits details about what constitutes quality and exceptions to the rule."
+  },
+  "Q51": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The trader must bear any reasonable costs of returning the goods, except for costs incurred by the consumer in returning the goods in person to the place where they took physical possession.",
+      "A refund must be given without undue delay and within 14 days of the trader agreeing to the refund.",
+      "The refund must be given using the same means of payment unless the consumer agrees otherwise.",
+      "The trader must not impose any fee on the consumer for the refund."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits several important procedural details about the refund process."
+  },
+  "Q52": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "Subsection (1) does not apply to a right of enforcement arising by reason of any breach by the debtor or hirer of the regulated agreement.",
+      "This section does not apply to a regulated deferred payment credit agreement."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is generally supported by the source text, but it omits exceptions where notice is not required, such as breaches by the debtor or specific types of agreements."
+  },
+  "Q53": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which specifies the credit limit for a consumer credit agreement as not exceeding \u00a35,000."
+  },
+  "Q54": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text. The enacted section 8(2) limited consumer credit agreements to \u00a35,000, while the current section 8(1) allows for credit of any amount."
+  },
+  "Q55": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The agreement cannot be cancelled if the unexecuted agreement is signed by the debtor or hirer at premises where the creditor, any party to a linked transaction, or the negotiator is carrying on business.",
+      "Section 67 does not apply where section 66A applies."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits some exceptions and conditions that are directly relevant to when a borrower can cancel a regulated agreement."
+  },
+  "Q56": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, with no missing points or unsupported claims."
+  },
+  "Q57": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "HMRC are no longer able to collect direct debits in excess of \u00a320 million due to a cap introduced by Bacs.",
+      "Affected customers should be referred to their Customer Compliance Manager (CCM)."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it misses some details about the cap on direct debits and the referral to a Customer Compliance Manager."
+  },
+  "Q58": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The AIS legislation ceased to apply to companies chargeable to corporation tax from 1 April 1996, which come within the loan relationships rules in Parts 5 and 6 of the Corporation Tax Act 2009.",
+      "The AIS applies only to non-corporate taxpayers, such as individuals and trusts."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it misses some details about the scope and changes in applicability of the AIS over time."
+  },
+  "Q59": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "P2P lending provides new opportunities for investors and new sources of finance for borrowers.",
+      "Both the lender and borrower benefit from better rates than they could get from a bank.",
+      "Repayments consist of return of the capital, interest, and any fees charged by the platform.",
+      "In the UK, operating a P2P lending platform is regulated by the Financial Conduct Authority (FCA)."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it misses some important points about the benefits of P2P lending and regulatory aspects."
+  },
+  "Q60": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The power to set-off applies only in England, Wales and Northern Ireland and aligns with existing common law in Scotland.",
+      "The legislation removes the need to seek authority from taxpayers before set-off takes place.",
+      "The legislation reinforces the need to tell the taxpayer of the set-off in writing."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is supported by the source text, but it misses some additional relevant details about the geographical application and procedural aspects of the set-off power."
+  },
+  "Q61": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which specifies that Tax Credit payments, Child Benefit payments, and Guardian's Allowance require special treatment under the set-off power as a matter of policy."
+  },
+  "Q62": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, with no missing points or unsupported claims."
+  },
+  "Q63": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "Manufacturer will provide EMV's inspectors with reasonable assistance at no additional charge.",
+      "Inspections must be at mutually agreed upon times.",
+      "If Products do not conform to the Agreement, they cannot be shipped until the issue is resolved."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits details about the manufacturer's obligation to provide assistance, the need for mutually agreed times, and the handling of non-conforming products."
+  },
+  "Q64": {
+    "unsupported_claims": [
+      "unless the Subcontractor has consented in writing (section 15.7)"
+    ],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "NEEDS_FIX",
+    "explanation": "The cited source text supports the immediate termination on a Change of Control but does not mention any condition about subcontractor consent."
+  },
+  "Q65": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The agreement can be terminated earlier in accordance with its provisions."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer correctly states the term of the agreement but omits the possibility of earlier termination as per the agreement's provisions."
+  },
+  "Q71": {
+    "unsupported_claims": [
+      "The iMine Corporation (JRVS) distributor agreement dated 19 July 2018 with SUNWAI Technology appoints SUNWAI a non-exclusive distributor of iMine cryptocurrency mining rigs and parts in the Territory of Taiwan."
+    ],
+    "missing_points": [
+      "The cited source text mentions a nonexclusive distributor of JRVS for certain cryptocurrency mining rig products but does not specify the date, parties involved, or the territory."
+    ],
+    "ambiguous": true,
+    "ambiguity_note": "The question is broad and could be answered by other documents in the knowledge base that are not cited here.",
+    "verdict": "NEEDS_FIX",
+    "explanation": "The cited source text does not fully support the expected answer's claims about the date, parties, and territory. The question is also ambiguous as it could be answered by other documents."
+  },
+  "Q73": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "Whether a term is fair is determined by taking into account the nature of the subject matter of the contract and by reference to all the circumstances existing when the term was agreed and to all of the other terms of the contract or of any other contract on which it depends (s.62(5))."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits the criteria for determining fairness, which is relevant to the question."
+  },
+  "Q74": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The insured must make the disclosure in a manner which would be reasonably clear and accessible to a prudent insurer.",
+      "Every material representation as to a matter of fact must be substantially correct, and every material representation as to a matter of expectation or belief must be made in good faith.",
+      "The insured does not need to disclose a circumstance if it diminishes the risk, the insurer knows it, ought to know it, is presumed to know it, or waives information."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "NEEDS_FIX",
+    "explanation": "The expected answer lacks several key points from the source text that are necessary to fully explain the duty of fair presentation."
+  },
+  "Q75": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "If the insurer treats the contract as terminated, it may refuse all liability for events after the fraudulent act.",
+      "The insurer need not return any premiums paid if the contract is terminated due to fraud."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits some details about the insurer's rights after terminating the contract due to fraud."
+  },
+  "Q76": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "If the insurer shows that there were reasonable grounds for disputing the claim, the insurer does not breach the term merely by failing to pay while the dispute is continuing.",
+      "The conduct of the insurer in handling the claim may be a relevant factor in deciding whether the term was breached.",
+      "Remedies for breach of the term are in addition to and distinct from any right to enforce payment of the sums due and any right to interest on those sums."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits some relevant details about disputes and remedies."
+  },
+  "Q77": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The debtor can discharge part of their indebtedness at any time by providing notice and making a payment before the time fixed by the agreement.",
+      "A notice to discharge indebtedness does not need to be in writing unless it relates to a regulated consumer credit agreement secured on land."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it misses some details about partial discharge and the non-requirement for written notice."
+  },
+  "Q78": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The court shall have regard to all matters it thinks relevant, including matters relating to the creditor and debtor.",
+      "A determination may be made even if the relationship has ended.",
+      "An order cannot be made for exempt agreements or those under the Bounce Back Loan Scheme."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits some relevant details about the court's considerations and exceptions."
+  },
+  "Q79": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The quality of goods includes their state and condition; and the following aspects (among others) are in appropriate cases aspects of the quality of goods\u2014 fitness for all the purposes for which goods of that kind are usually supplied; appearance and finish; freedom from minor defects; safety; durability.",
+      "The term about satisfactory quality does not cover anything which makes the quality of the goods unsatisfactory if it was specifically drawn to the consumer's attention before the contract was made, or if the consumer examines the goods before the contract is made and that examination ought to reveal the issue, or in the case of a contract to supply goods by sample, which would have been apparent on a reasonable examination of the sample.",
+      "The relevant circumstances include any public statement about the specific characteristics of the goods made by the trader, the producer or any representative of the trader or the producer."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer captures the core idea of satisfactory quality but omits specific aspects and exceptions detailed in the source."
+  },
+  "Q80": {
+    "unsupported_claims": [
+      "consumer remedies are in s.54"
+    ],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The claim about consumer remedies being in s.54 is not directly supported by the cited text, though it is referenced. The main point about reasonable care and skill is supported."
+  },
+  "Q81": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The consumer has the right to a price reduction if the digital content does not conform to the contract (s.42(2)(b)).",
+      "The consumer cannot treat the contract as at an end for breach of a term related to digital content conformity (s.42(8)).",
+      "Digital content not conforming within six months of supply is presumed not to have conformed at the time of supply (s.42(9))."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits some relevant rights and details about the consumer's options."
+  },
+  "Q82": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "Subsection (1) does not apply to a right of enforcement arising by reason of any breach by the debtor or hirer of the regulated agreement.",
+      "This section does not apply to a regulated deferred payment credit agreement."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it misses exceptions where the notice requirement does not apply, such as breaches by the debtor or specific types of agreements."
+  },
+  "Q83": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The agreement cannot be cancelled if the unexecuted agreement is signed by the debtor at premises where the creditor, any party to a linked transaction, or the negotiator is carrying on business."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits a condition under which the agreement cannot be cancelled."
+  },
+  "Q84": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The short-term right to reject is subject to section 22.",
+      "The right to repair or replacement is available under section 23.",
+      "The consumer's entitlement to receive a refund must be given without undue delay, and in any event within 14 days beginning with the day on which the trader agrees that the consumer is entitled to a refund (s.20(15)).",
+      "If the consumer exercises the final right to reject, any refund to the consumer may be reduced by a deduction for use, but no deduction may be made if the final right to reject is exercised in the first 6 months unless the goods are a motor vehicle or specified by order (s.24(8)-(10))."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the cited text, but it omits some details about the rights and processes involved in rejecting goods and obtaining a refund."
+  },
+  "Q85": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The legislation removes the need to seek authority from taxpayers before set-off takes place.",
+      "HMRC must inform the taxpayer of the set-off in writing.",
+      "Set-off is at HMRC's discretion and not reversible without HMRC's consent unless there is an error.",
+      "Set-off cannot happen unless the appropriate conditions have been met, such as verification and agreement of the claim."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it misses some procedural details about how HMRC handles set-offs, such as the removal of the need for taxpayer authority and the requirement to inform the taxpayer in writing."
+  },
+  "Q86": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The AIS legislation ceased to apply to companies chargeable to corporation tax from 1 April 1996.",
+      "The AIS applies only to non-corporate taxpayers, such as individuals and trusts.",
+      "The AIS does not apply to shares in a company.",
+      "There are exemptions from the scheme in certain circumstances, such as holdings of securities of less than \u00a35000, certain types of trust and charities, personal representatives, traders, non-residents and others."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits some details about exemptions and applicability to non-corporate taxpayers."
+  },
+  "Q87": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The platform provides a connection and management service that puts lenders in contact with borrowers.",
+      "Both the lender and borrower benefit from better rates than they could get from a bank.",
+      "Repayments consist of return of capital, interest, and any fees charged by the platform."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits some details about the platform's role and the benefits of P2P lending."
+  },
+  "Q88": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which states that either party may terminate the agreement without cause with thirty days' notice."
+  },
+  "Q89": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which states that neither party can assign rights or obligations without prior written consent from the other party."
+  },
+  "Q90": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, with no missing points or unsupported claims."
+  },
+  "Q91": {
+    "unsupported_claims": [
+      "unless the Subcontractor has consented in writing (section 15.7)"
+    ],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "NEEDS_FIX",
+    "explanation": "The cited source text supports the claim that the agreement terminates on a Change of Control, but does not mention any condition about the Subcontractor's written consent."
+  },
+  "Q92": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer accurately reflects the cited source text, which states the term of the agreement starts on April 1, 1999, and continues for six months unless terminated earlier."
+  },
+  "Q93": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text and directly addresses the question."
+  },
+  "Q94": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text, which clearly states that a trader cannot exclude or restrict liability for death or personal injury caused by negligence in a consumer contract. It also mentions that such terms may be regarded as unfair, aligning with the source text."
+  },
+  "Q95": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is fully supported by the cited source text."
+  },
+  "Q96": {
+    "unsupported_claims": [],
+    "missing_points": [],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "OK",
+    "explanation": "The expected answer is supported by the cited source text and correctly reflects the information provided."
+  },
+  "Q97": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "It is for the insurer to show that a qualifying misrepresentation was deliberate or reckless.",
+      "It is presumed, unless the contrary is shown, that the consumer had the knowledge of a reasonable consumer and knew that a matter about which the insurer asked a clear and specific question was relevant to the insurer."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer is mostly supported by the source text, but it omits details about the burden of proof and presumptions regarding the consumer's knowledge."
+  },
+  "Q98": {
+    "unsupported_claims": [],
+    "missing_points": [
+      "The insurer need not return any of the premiums paid, except to the extent (if any) that it would be unfair to the consumer to retain them."
+    ],
+    "ambiguous": false,
+    "ambiguity_note": "",
+    "verdict": "MINOR_ISSUE",
+    "explanation": "The expected answer correctly identifies the consequences of deliberate or reckless misrepresentation but omits the detail about the insurer's obligation regarding premiums."
+  }
+}

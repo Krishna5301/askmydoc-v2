@@ -1,0 +1,5 @@
+openai>=1.40
+python-dotenv>=1.0
+numpy
+rank_bm25
+sentence-transformers   # only for the free local bge-small model

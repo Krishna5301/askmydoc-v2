@@ -1,0 +1,6 @@
+psycopg[binary]>=3.1
+pgvector>=0.3.2
+numpy
+python-dotenv
+pyjwt>=2.8
+bcrypt>=4.0

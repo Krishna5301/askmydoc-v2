@@ -1,0 +1,138 @@
+{
+  "v1_baseline": {
+    "n_chunks": 72457,
+    "mean_tokens": 119.6,
+    "p90_tokens": 143.5,
+    "max_tokens": 143.8,
+    "restricted_chunks_in_top10": 0,
+    "parent_covers_gold_span": 1.0,
+    "scores": {
+      "text": {
+        "r1": 0.579,
+        "r3": 0.658,
+        "r5": 0.711,
+        "r10": 0.763,
+        "mrr": 0.632,
+        "n": 38
+      },
+      "all": {
+        "r1": 0.468,
+        "r3": 0.532,
+        "r5": 0.574,
+        "r10": 0.617,
+        "mrr": 0.514,
+        "n": 47
+      },
+      "contract": {
+        "r1": 0.0,
+        "r3": 0.0,
+        "r5": 0.0,
+        "r10": 0.0,
+        "mrr": 0.016,
+        "n": 9
+      }
+    }
+  },
+  "B_recursive_400tok": {
+    "n_chunks": 24011,
+    "mean_tokens": 360.5,
+    "p90_tokens": 452.5,
+    "max_tokens": 460.0,
+    "restricted_chunks_in_top10": 0,
+    "parent_covers_gold_span": 1.0,
+    "scores": {
+      "text": {
+        "r1": 0.605,
+        "r3": 0.684,
+        "r5": 0.711,
+        "r10": 0.763,
+        "mrr": 0.655,
+        "n": 38
+      },
+      "all": {
+        "r1": 0.489,
+        "r3": 0.553,
+        "r5": 0.596,
+        "r10": 0.638,
+        "mrr": 0.537,
+        "n": 47
+      },
+      "contract": {
+        "r1": 0.0,
+        "r3": 0.0,
+        "r5": 0.111,
+        "r10": 0.111,
+        "mrr": 0.036,
+        "n": 9
+      }
+    }
+  },
+  "C_structure_aware": {
+    "n_chunks": 24027,
+    "mean_tokens": 348.0,
+    "p90_tokens": 441.0,
+    "max_tokens": 500.0,
+    "restricted_chunks_in_top10": 0,
+    "parent_covers_gold_span": 1.0,
+    "scores": {
+      "text": {
+        "r1": 0.605,
+        "r3": 0.684,
+        "r5": 0.737,
+        "r10": 0.763,
+        "mrr": 0.657,
+        "n": 38
+      },
+      "all": {
+        "r1": 0.489,
+        "r3": 0.553,
+        "r5": 0.617,
+        "r10": 0.638,
+        "mrr": 0.539,
+        "n": 47
+      },
+      "contract": {
+        "r1": 0.0,
+        "r3": 0.0,
+        "r5": 0.111,
+        "r10": 0.111,
+        "mrr": 0.038,
+        "n": 9
+      }
+    }
+  },
+  "C_structure_aware+header": {
+    "n_chunks": 24027,
+    "mean_tokens": 348.0,
+    "p90_tokens": 441.0,
+    "max_tokens": 500.0,
+    "restricted_chunks_in_top10": 0,
+    "parent_covers_gold_span": 1.0,
+    "scores": {
+      "text": {
+        "r1": 0.579,
+        "r3": 0.658,
+        "r5": 0.789,
+        "r10": 0.816,
+        "mrr": 0.654,
+        "n": 38
+      },
+      "all": {
+        "r1": 0.468,
+        "r3": 0.596,
+        "r5": 0.723,
+        "r10": 0.766,
+        "mrr": 0.573,
+        "n": 47
+      },
+      "contract": {
+        "r1": 0.0,
+        "r3": 0.333,
+        "r5": 0.444,
+        "r10": 0.556,
+        "mrr": 0.23,
+        "n": 9
+      }
+    }
+  }
+}
