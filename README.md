@@ -1,5 +1,7 @@
 # AskMyDoc v2: evidence-driven RAG for UK financial regulation and contracts
 
+> **Try it:** [Retrieval Explorer](https://krishnachaitanyamakthala.com/askmydoc-v2.html) — pick a test question and see what each method retrieved, with the correct section marked.
+
 > **Status: in progress.** The retrieval stages (parsing → evaluation set → chunking → embeddings → vector store → retrieval → reranking) are built and measured. Query rewriting, answer generation, guardrails, API and deployment are next.
 
 AskMyDoc v2 is a ground-up rebuild of [AskMyDoc v1](https://github.com/Krishna5301/AskMyDoc), a general "chat with your PDF" app built on default settings. v2 answers questions over a fixed library of UK legal and regulatory documents for three user roles. **Every design choice is tested on a fixed evaluation set before it is adopted.** Nothing was chosen because it "sounds advanced".
